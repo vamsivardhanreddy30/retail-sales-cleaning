@@ -1,0 +1,5 @@
+Exit code: 1
+STDOUT:
+
+STDERR:
+ERROR: input CSV must have a header and at least one data row.

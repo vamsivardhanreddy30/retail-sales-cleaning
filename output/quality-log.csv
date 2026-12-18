@@ -1,0 +1,12 @@
+check,result,notes
+Input rows,525,Original CSV data rows
+Exact duplicate copies removed,25,First copy retained
+Rows after deduplication,500,Before quarantine
+Unique rows with invalid dates,10,After deduplication
+Unique rows with missing prices,8,After deduplication
+Rows with both issues,1,Counted once in quarantine
+Quarantined unique rows,17,See quarantine.csv
+Clean output rows,483,See retail-sales-clean.csv
+Reconciliation,525,Should equal input rows
+Net sales rule,quantity * unit_price for nonreturned rows; 0 for returned rows,Unit cost retained separately
+Category rule,Trim leading and trailing whitespace,Raw CSV unchanged

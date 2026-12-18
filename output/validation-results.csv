@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,One clean row with net_sales 480.00,1 clean rows; net_sales=480.00,PASS,validation-evidence/T01.txt
+T02,Empty input,Reject input with a nonzero exit code and clear error,Exit code 1; ERROR: input CSV must have a header and at least one data row.,PASS,validation-evidence/T02.txt
+T03,Negative price,Quarantine the row for a negative price,1 quarantined; reason=unit_price_must_be_nonnegative,PASS,validation-evidence/T03.txt

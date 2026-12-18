@@ -1,0 +1,12 @@
+Exit code: 0
+STDOUT:
+Input rows: 1
+Exact duplicate rows removed: 0
+Rows after exact deduplication: 1
+Quarantined unique rows: 0
+Clean output rows: 1
+Reconciliation (clean + quarantine + duplicates): 1
+Clean CSV: <project>\validation-evidence\T01\retail-sales-clean.csv
+Quarantine CSV: <project>\validation-evidence\T01\quarantine.csv
+
+STDERR:

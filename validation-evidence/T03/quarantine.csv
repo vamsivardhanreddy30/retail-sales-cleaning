@@ -1,0 +1,2 @@
+source_row,order_id,date,region,category,quantity,unit_price,unit_cost,returned,quarantine_reason
+2,SYN-NEG-01,2026-01-10,North,Office,2,-10,5,0,unit_price_must_be_nonnegative

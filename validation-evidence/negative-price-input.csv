@@ -1,0 +1,2 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+SYN-NEG-01,2026-01-10,North,Office,2,-10,5,0

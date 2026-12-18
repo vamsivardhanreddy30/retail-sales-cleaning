@@ -1,0 +1,2 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+SYN-NORMAL-01,2026-01-10,North,Office,6,80,50,0
